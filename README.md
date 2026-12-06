@@ -11,7 +11,7 @@
 ## 运行
 
 ```bash
-python -m unittest discover -s tests -v
+python -m unittest test_evaluator -v
 python evaluator.py
 ```
 
